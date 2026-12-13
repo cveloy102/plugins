@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T06:01:15.000Z",
+  "updated_at": "2026-12-13T04:24:11.649Z",
   "plugins": [
     {
       "id": "local.capture-shortcut",
@@ -542,14 +542,14 @@
     },
     {
       "id": "reimscommunity.usb-redir",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "name": {
         "zh-CN": "USB 直通（原生）",
         "en-US": "Native USB Passthrough"
       },
       "description": {
-        "zh-CN": "将可用的 Windows USB 设备连接到运行中的 Reims 虚拟机。",
-        "en-US": "Connect available Windows USB devices to a running Reims virtual machine."
+        "zh-CN": "将 Windows USB 设备连接到运行中的 Reims 虚拟机。首次打开面板时会从 GitHub 下载缺少的助手（约 127 MB）。",
+        "en-US": "Connect Windows USB devices to a running Reims VM. On first use, the panel downloads the helper from GitHub if needed (about 127 MB)."
       },
       "publisher": "yxc0915",
       "license": "Apache-2.0",
@@ -572,16 +572,29 @@
         "vm:read",
         "ui:slot",
         "fs:plugin_data",
-        "process:spawn"
+        "process:spawn",
+        "net:https://github.com"
       ],
-      "download_url": "https://github.com/yxc0915/Reims-Go/releases/download/usb-redir-v0.1.0-alpha.1/reimscommunity.usb-redir-0.1.0-alpha.1.zip",
-      "sha256": "807a7d01ca6dd8690a14b4c75c92c9fec649818ccd0aab63c10d8170ac8a564c",
-      "size_bytes": 1404799,
+      "download_url": "https://github.com/yxc0915/Reims-Go/releases/download/usb-redir-v0.1.0-alpha.2/reimscommunity.usb-redir-0.1.0-alpha.2.zip",
+      "sha256": "4d25d1a77c988a178ddac0b92ce1d032d49f50ea256d267bb061810cfeb1dede",
+      "size_bytes": 1518016,
       "changelog": {
-        "zh-CN": "**USB 直通（原生）0.1.0-alpha.1** 是面向 Windows x64 的社区预览插件。启动支持 QEMU `usb-redir` 的虚拟机后，可在插件面板选择实际连接的 USB 设备，勾选接入，取消勾选释放。 1. 下载完整测试包并解压，导入其中的 `reimscommunity.usb-redir-0.1.0-alpha.1.zip`。也可以从支持 Alpha 的插件市场安装同一个 ZIP。 2. 在插件面板把辅助工具目录设为解压后的 `Window...",
-        "en-US": "**USB 直通（原生）0.1.0-alpha.1** 是面向 Windows x64 的社区预览插件。启动支持 QEMU `usb-redir` 的虚拟机后，可在插件面板选择实际连接的 USB 设备，勾选接入，取消勾选释放。 1. 下载完整测试包并解压，导入其中的 `reimscommunity.usb-redir-0.1.0-alpha.1.zip`。也可以从支持 Alpha 的插件市场安装同一个 ZIP。 2. 在插件面板把辅助工具目录设为解压后的 `Window..."
+        "zh-CN": "在 Windows x64 的 Reims-Go 插件市场切换到 Alpha，安装或更新「USB 直通（原生）」并启用。首次打开面板时，插件会保留已有的有效助手目录。缺少助手时，Reims-Go 会从 GitHub 下载约 127 MB 的[配套测试包](https://github.com/yxc0915/Reims-Go/releases/tag/usb-redir-v0.1.0-alpha.1)，校验 SHA-256，只解压 Windows-USB，然后自动填写目...",
+        "en-US": "在 Windows x64 的 Reims-Go 插件市场切换到 Alpha，安装或更新「USB 直通（原生）」并启用。首次打开面板时，插件会保留已有的有效助手目录。缺少助手时，Reims-Go 会从 GitHub 下载约 127 MB 的[配套测试包](https://github.com/yxc0915/Reims-Go/releases/tag/usb-redir-v0.1.0-alpha.1)，校验 SHA-256，只解压 Windows-USB，然后自动填写目..."
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.2",
+          "channel": "alpha",
+          "download_url": "https://github.com/yxc0915/Reims-Go/releases/download/usb-redir-v0.1.0-alpha.2/reimscommunity.usb-redir-0.1.0-alpha.2.zip",
+          "sha256": "4d25d1a77c988a178ddac0b92ce1d032d49f50ea256d267bb061810cfeb1dede",
+          "size_bytes": 1518016,
+          "published_at": "2026-12-13T04:22:13Z",
+          "changelog": {
+            "zh-CN": "在 Windows x64 的 Reims-Go 插件市场切换到 Alpha，安装或更新「USB 直通（原生）」并启用。首次打开面板时，插件会保留已有的有效助手目录。缺少助手时，Reims-Go 会从 GitHub 下载约 127 MB 的[配套测试包](https://github.com/yxc0915/Reims-Go/releases/tag/usb-redir-v0.1.0-alpha.1)，校验 SHA-256，只解压 Windows-USB，然后自动填写目...",
+            "en-US": "在 Windows x64 的 Reims-Go 插件市场切换到 Alpha，安装或更新「USB 直通（原生）」并启用。首次打开面板时，插件会保留已有的有效助手目录。缺少助手时，Reims-Go 会从 GitHub 下载约 127 MB 的[配套测试包](https://github.com/yxc0915/Reims-Go/releases/tag/usb-redir-v0.1.0-alpha.1)，校验 SHA-256，只解压 Windows-USB，然后自动填写目..."
+          }
+        },
         {
           "version": "0.1.0-alpha.1",
           "channel": "alpha",
@@ -601,8 +614,8 @@
         "windows",
         "macos"
       ],
-      "downloads": 25,
-      "updated_at": "2026-12-04T15:01:41Z"
+      "downloads": 323,
+      "updated_at": "2026-12-13T04:22:13Z"
     },
     {
       "id": "reims.goldengate",

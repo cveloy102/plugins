@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T06:01:15.000Z",
+  "updated_at": "2026-12-13T04:24:11.649Z",
   "plugin_count": 11,
   "withdrawn_count": 0,
   "entries": [
@@ -54,9 +54,9 @@
     },
     {
       "id": "reimscommunity.usb-redir",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "channel": "alpha",
-      "sha256": "807a7d01ca6dd8690a14b4c75c92c9fec649818ccd0aab63c10d8170ac8a564c"
+      "sha256": "4d25d1a77c988a178ddac0b92ce1d032d49f50ea256d267bb061810cfeb1dede"
     },
     {
       "id": "reims.goldengate",
